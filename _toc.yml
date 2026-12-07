@@ -1,0 +1,36 @@
+format: jb-book
+root: course
+parts:
+  - caption: Занятие 1. Белковый обмен и голодание
+    chapters:
+      - file: protein-intro
+      - file: starvation-forms
+      - file: starvation-stages
+      - file: protein-turnover
+      - file: plasma-proteins
+      - file: amino-acid-metabolism
+      - file: nitrogen-end-products
+      - file: practice-starvation
+      - file: practice-urea
+  - caption: Занятие 2. Углеводный обмен
+    chapters:
+      - file: intro
+      - file: digestion-and-absorption
+        sections:
+          - file: glycogen-metabolism
+          - file: intermediary-metabolism
+          - file: renal-glucose-handling
+      - file: hypoglycemia
+      - file: hyperglycemia
+      - file: insulin-deficiency
+      - file: diabetes-metabolism-and-complications
+      - file: practice-glucosuria
+  - caption: Занятие 3. Липидный обмен
+    chapters:
+      - file: lipid-intro
+      - file: lipid-digestion
+      - file: plasma-lipids
+      - file: adipose-metabolism
+      - file: ketosis
+      - file: cholesterol-atherosclerosis
+      - file: practice-ketonuria
