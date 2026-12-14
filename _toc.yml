@@ -34,3 +34,12 @@ parts:
       - file: ketosis
       - file: cholesterol-atherosclerosis
       - file: practice-ketonuria
+  - caption: Занятие 4. Водно-минеральный обмен
+    chapters:
+      - file: water-intro
+      - file: water-balance
+      - file: water-control
+      - file: water-filtration
+      - file: water-shifts
+      - file: water-edema
+      - file: practice-water
