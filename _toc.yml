@@ -45,3 +45,13 @@ parts:
       - file: water-edema-types
       - file: water-heart-kidney
       - file: practice-water
+  - caption: Занятие 5. Кислотно-основное состояние
+    chapters:
+      - file: acid-base-intro
+      - file: acid-base-values
+      - file: acid-base-equation
+      - file: acid-base-buffers
+      - file: acid-base-organs
+      - file: acid-base-respiratory
+      - file: acid-base-metabolic
+      - file: acid-base-cases
