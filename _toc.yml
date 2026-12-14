@@ -34,7 +34,7 @@ parts:
       - file: ketosis
       - file: cholesterol-atherosclerosis
       - file: practice-ketonuria
-  - caption: Занятие 4. Водно-минеральный обмен
+  - caption: Занятие 4. Водно-электролитный обмен. Отёки
     chapters:
       - file: water-intro
       - file: water-balance
@@ -42,4 +42,6 @@ parts:
       - file: water-filtration
       - file: water-shifts
       - file: water-edema
+      - file: water-edema-types
+      - file: water-heart-kidney
       - file: practice-water
